@@ -1,0 +1,19 @@
+{
+  "scanned": "2026-12-10",
+  "findings": {
+    "fonts": "Instrument Sans from Vite on the app and isolated Almanac Hanken Grotesk, Newsreader, and IBM Plex Mono on Hum.",
+    "palette": "Dose app tokens in resources/css/tokens.css; Almanac slate and magenta in resources/css/hum/tokens.css.",
+    "motion": "CSS utility transitions; no motion library in resources/js/app.js.",
+    "spacing": "Tailwind 4 spacing scale and shared Hallmark scale in resources/css/hum/tokens.css.",
+    "framework": "Laravel 13, PHP 8.3 target, Tailwind 4, Vite 8.3.8."
+  },
+  "preserve": [
+    "Role-aware navigation and named routes",
+    "Dashboard data, payment and expense forms, confirmation handlers, role navigation, and current empty states",
+    "Indonesian copy, named routes, and the app's live figures"
+  ],
+  "introduce": [
+    "A public Hum landing page with Split Studio structure and Almanac records styling",
+    "A resident dashboard preview with empty values and four replaceable product slots"
+  ]
+}

@@ -1,0 +1,100 @@
+[
+ {
+  "mode": "build",
+  "shape": "Split Studio",
+  "theme": "almanac",
+  "axes": "mid/grotesk-sans/chromatic-magenta",
+  "hero": "Banner with concise copy and a resident dashboard sample beside it",
+  "nav": "floating pill with section link and existing-account login",
+  "footer": "letter close with a login link",
+  "imagery": "product built in four replaceable slots; no photographs",
+  "photos": [],
+  "entry": "Hum resident dues and RT cash workflows",
+  "fingerprint": "Left-margin|Two-column asymmetric|Negative space|Outlined|Tightly cropped to the grid|None",
+  "sections": [
+   "resident dashboard preview",
+   "resident and officer roles",
+   "monthly cash report",
+   "payment review",
+   "expense approval",
+   "footer"
+  ],
+  "signature": "resident dashboard with blank real-data fields",
+  "waived": [],
+  "prompt": "Hum",
+  "date": "2026-12-10"
+ },
+ {
+  "mode": "build",
+  "shape": "Marquee Hero",
+  "theme": "broadside",
+  "axes": "light/display-condensed/warm",
+  "hero": "Corridor, full-screen statement with an account login action",
+  "nav": "masthead wordmark and login action",
+  "footer": "index columns",
+  "imagery": "product sample, built ledger rows; no photographs",
+  "photos": [],
+  "entry": "Hum public RT cash and dues introduction",
+  "fingerprint": "Centred display|Single column|Hairline|Solid|None|None",
+  "sections": [
+   "hero statement",
+   "sample dues ledger",
+   "resident, treasurer, and chair roles",
+   "expense approval",
+   "payment flow",
+   "footer"
+  ],
+  "signature": "sample dues ledger below the fold, with no invented account values",
+  "waived": [],
+  "prompt": "Hum",
+  "date": "2026-12-10"
+ },
+ {
+  "mode": "redesign",
+  "depth": "restyle",
+  "scope": "app",
+  "shape": "app screen",
+  "theme": "dose",
+  "axes": "warm-paper/grotesk-sans/pharmacy-green",
+  "hero": "none, working screens",
+  "nav": "kept role-aware top bar",
+  "footer": "compact RT footer",
+  "imagery": "none",
+  "entry": "resident dues ledger, treasurer transfer queue, chair approval queue",
+  "fingerprint": "kasrtdigital-dose-warm-paper-ledgers",
+  "sections": [
+   "resident account and dues",
+   "treasurer cash summary and transfer queue",
+   "chair cash summary and expense approvals"
+  ],
+  "signature": "role-specific cash and dues ledgers",
+  "photos": [],
+  "waived": [],
+  "prompt": "Dose",
+  "date": "2026-12-08"
+ },
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "app",
+  "shape": "app screen",
+  "theme": "refract",
+  "axes": "light/grotesk-sans/cool",
+  "hero": "none, working screens",
+  "nav": "kept role-aware top bar",
+  "footer": "compact RT footer",
+  "imagery": "none",
+  "entry": "resident dues ledger, treasurer transfer queue, chair approval queue",
+  "fingerprint": "kasrtdigital-refract-water-pool-app-ledgers",
+  "sections": [
+   "resident account and dues",
+   "treasurer cash summary and transfer queue",
+   "chair cash summary and expense approvals"
+  ],
+  "signature": "role-specific ledger",
+  "photos": [],
+  "waived": [],
+  "prompt": "Refract",
+  "date": "2026-12-08"
+ }
+]
