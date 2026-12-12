@@ -28,7 +28,7 @@
     "src": "_instrument-sans-600-normal-B9e8oLYv.woff"
   },
   "resources/css/app.css": {
-    "file": "assets/app-Djv5bT3m.css",
+    "file": "assets/app-98Z093G8.css",
     "name": "app",
     "names": [
       "app.css"
@@ -43,6 +43,15 @@
       "hum.css"
     ],
     "src": "resources/css/hum.css",
+    "isEntry": true
+  },
+  "resources/css/login.css": {
+    "file": "assets/login-2ESHmYW1.css",
+    "name": "login",
+    "names": [
+      "login.css"
+    ],
+    "src": "resources/css/login.css",
     "isEntry": true
   },
   "resources/js/app.js": {
